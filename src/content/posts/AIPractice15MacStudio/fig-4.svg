@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540">
+  <rect x="0" y="0" width="720" height="540" rx="14" fill="#F2F4F3"/>
+  <rect x="1" y="1" width="718" height="538" rx="13" fill="none" stroke="#D4DCD8" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="8" height="26" rx="2" fill="#0B8A6A"/>
+  <text x="42" y="40" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="900" fill="#141C1A">本地 AI 工作站：三块拼图，已就位两块</text>
+  <text x="696" y="39" text-anchor="end" font-family="'DejaVu Sans Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#C27D0E">2 / 3 READY</text>
+  <line x1="24" y1="58" x2="696" y2="58" stroke="#D4DCD8" stroke-width="1.2"/>
+
+  <!-- Main Dark Precision Assembly Bay -->
+  <rect x="24" y="74" width="672" height="352" rx="12" fill="#111817" stroke="#263632" stroke-width="1.5"/>
+  <!-- Subtle technical blueprint grid lines inside assembly bay -->
+  <line x1="360" y1="74" x2="360" y2="426" stroke="#263632" stroke-width="1" stroke-dasharray="4 6"/>
+  <line x1="24" y1="250" x2="696" y2="250" stroke="#263632" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- PIECE 1 (Top-Left, LOCKED): M5 Ultra 硬件 -->
+  <g>
+    <!-- Interlocking Puzzle Shape with bottom tenon and right recessed notch -->
+    <path d="M46,96 h288 a10,10 0 0 1 10,10 v38 c-14,0 -22,8 -22,22 c0,14 8,22 22,22 v40 a10,10 0 0 1 -10,10 h-112 c0,14 -8,22 -22,22 c-14,0 -22,-8 -22,-22 h-132 a10,10 0 0 1 -10,-10 v-122 a10,10 0 0 1 10,-10 z"
+          fill="#172220" stroke="#2EE6A6" stroke-width="2.2"/>
+    <circle cx="68" cy="122" r="6" fill="#2EE6A6" opacity="1.00"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="84" y="127" font-family="'DejaVu Sans Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="900" fill="#2EE6A6">01 · READY ✓</text>
+    <text x="60" y="160" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="900" fill="#FFFFFF">M5 Ultra 256GB 硬件</text>
+    <text x="60" y="188" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#9CB2AA">80核GPU · 256GB统一内存 · 4TB</text>
+    <text x="60" y="214" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="800" fill="#2EE6A6">正常温区 · 安静上桌</text>
+  </g>
+
+  <!-- PIECE 2 (Bottom-Left, LOCKED into Piece 1): oMLX + Splash 引擎 -->
+  <g>
+    <path d="M46,256 h132 c0,14 8,22 22,22 c14,0 22,-8 22,-22 h112 a10,10 0 0 1 10,10 v38 c-14,0 -22,8 -22,22 c0,14 8,22 22,22 v42 a10,10 0 0 1 -10,10 h-288 a10,10 0 0 1 -10,-10 v-124 a10,10 0 0 1 10,-10 z"
+          fill="#172220" stroke="#67B7D1" stroke-width="2.2"/>
+    <circle cx="68" cy="284" r="6" fill="#67B7D1" opacity="1.00"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="84" y="289" font-family="'DejaVu Sans Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="900" fill="#67B7D1">02 · READY ✓</text>
+    <text x="60" y="322" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="900" fill="#FFFFFF">oMLX + Splash 引擎</text>
+    <text x="60" y="350" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#9CB2AA">0.2s SSD 缓存 · 818.1 tok/s 8并发</text>
+    <text x="60" y="376" font-family="'DejaVu Sans Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#67B7D1">splash_path 协同 · 首字吞吐就位</text>
+  </g>
+
+  <!-- Magnetic Alignment Guides in the Open Right Socket -->
+  <g opacity="0.85">
+    <animate attributeName="opacity" values="0.35;1;1;0.35" keyTimes="0;0.42;0.68;1" dur="4.4s" repeatCount="indefinite"/>
+    <path d="M342 166 H386" stroke="#F5B041" stroke-width="2.2" stroke-dasharray="6 5" stroke-dashoffset="0.0"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/></path>
+    <path d="M342 326 H386" stroke="#F5B041" stroke-width="2.2" stroke-dasharray="6 5" stroke-dashoffset="0.0"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.4s" repeatCount="indefinite"/></path>
+    <circle cx="333" cy="166" r="5" fill="#F5B041"/>
+    <circle cx="333" cy="326" r="5" fill="#F5B041"/>
+  </g>
+
+  <!-- PIECE 3 (Right, APPROACHING / PENDING): 本地独立平滑小模型 -->
+  <g transform="translate(0.0,0)">
+    <animateTransform attributeName="transform" type="translate" values="34,0; 6,0; 6,0; 34,0" keyTimes="0;0.42;0.68;1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1; 0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite"/>
+    <!-- Tall interlocking puzzle module with two left tenons that mate perfectly into Piece 1 & Piece 2 notches! -->
+    <path d="M366,96 h254 a10,10 0 0 1 10,10 v284 a10,10 0 0 1 -10,10 h-254 a10,10 0 0 1 -10,-10 v-42 c-14,0 -22,-8 -22,-22 c0,-14 8,-22 22,-22 v-116 c-14,0 -22,-8 -22,-22 c0,-14 8,-22 22,-22 v-38 a10,10 0 0 1 10,-10 z"
+          fill="#221D13" stroke="#F5B041" stroke-width="2.4" stroke-dasharray="8 5"/>
+    <rect x="376" y="114" width="132" height="26" rx="13" fill="#C27D0E" opacity="0.28" stroke="#F5B041" stroke-width="1.2"/>
+    <text x="442" y="132" text-anchor="middle" font-family="'DejaVu Sans Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="900" fill="#F5B041">03 · WAITING …</text>
+
+    <text x="376" y="176" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">本地独立平滑</text>
+    <text x="376" y="206" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="900" fill="#F5B041">小模型（待补齐）</text>
+
+    <line x1="376" y1="226" x2="610" y2="226" stroke="#4A3B1E" stroke-width="1.2"/>
+    <text x="376" y="256" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#F5E9CE">· 体量不大，单机流畅常驻</text>
+    <text x="376" y="286" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#F5E9CE">· 推理与工具调用足够稳</text>
+    <text x="376" y="316" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#F5E9CE">· 稳稳接住 Skydive 桌面操控</text>
+    <text x="376" y="346" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#F5B041">· 少切云端 API，铝盒子立住</text>
+  </g>
+
+  <!-- Bottom Context Strip: Echoing Skydive -->
+  <rect x="24" y="442" width="672" height="76" rx="10" fill="#FFFFFF" stroke="#D4DCD8" stroke-width="1.4"/>
+  <rect x="38" y="458" width="112" height="44" rx="7" fill="#E3F5EE" stroke="#0B8A6A" stroke-width="1.4"/>
+  <text x="94" y="477" text-anchor="middle" font-family="'DejaVu Sans Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="900" fill="#0B8A6A">SKYDIVE</text>
+  <text x="94" y="495" text-anchor="middle" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="800" fill="#141C1A">桌面智能体</text>
+  <text x="168" y="476" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="900" fill="#141C1A">看屏、控屏、不碰键盘的会议——天然适合跑在本地</text>
+  <text x="168" y="502" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#647571">少一层网络延迟 · 少一层隐私与额度顾虑 · 等最后一块拼图咬合</text>
+</svg>
