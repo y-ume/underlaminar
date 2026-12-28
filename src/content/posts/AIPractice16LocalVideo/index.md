@@ -1,6 +1,6 @@
 ---
 title: "AI实践16 | M5 Ultra 256GB 跑本地视频模型：能跑多快，卡在哪"
-published: 2026-12-27
+published: 2026-12-28
 description: "在 Apple M5 Ultra 256GB Mac Studio 上实测 LTX-2.5 与 MiniMax H3，给出从 30 秒极速到 720p+FlashVSR 4K 超分的单帧成本、五组对比与真实边界。"
 image: "./cover.png"
 tags: ["AI", "AIPractice"]
