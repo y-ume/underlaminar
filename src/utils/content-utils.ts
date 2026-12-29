@@ -14,6 +14,8 @@ async function getRawSortedPosts() {
 		const dateB = new Date(b.data.published);
 		const diff = dateB.getTime() - dateA.getTime();
 		if (diff !== 0) return diff;
+		const orderDiff = (b.data.order ?? 0) - (a.data.order ?? 0);
+		if (orderDiff !== 0) return orderDiff;
 		return b.slug.localeCompare(a.slug, undefined, { numeric: true });
 	});
 	return sorted;
